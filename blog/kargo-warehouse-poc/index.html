@@ -6,6 +6,7 @@
 <p>When I first configured a Kargo Warehouse, I wanted a small test that answered one question: when a new container image reaches a registry, does Kargo discover it?</p>
 <p>Using an existing public image proves that Kargo can read a registry, but it does not provide much control over when a new version appears. A better test is to publish a tiny image under my own account, give each release a semantic version, and watch Kargo turn those releases into Freight.</p>
 <p>This POC uses GitHub Actions, GitHub Container Registry (GHCR), and a minimal HTTP server. For the wider delivery architecture and how Warehouse, Freight, Stage, and Promotion fit together, see <a href="../../gke/gke-kargo/"><em>Build Once, Promote Forward with Kargo</em></a>.</p>
+<p><img src="/assets/blog/kargo-warehouse-poc/banner.webp" alt="Kargo Promotes non-image Artifact"></p>
 <!-- more -->
 <h2 id="what-this-poc-proves">What This POC Proves</h2>
 <p>The test has two successful outcomes:</p>
